@@ -14,7 +14,7 @@ const age = 20;
 const hasLicense = true;
 
 if (age >= 18 && hasLicense) {
-  logger.info('Driving Status', 'Can drive a car.');
+  logger.info('Driving Status', 'Can drive a car.'); 
 } else if (age >= 18 && !hasLicense) {
   logger.info('Driving Status', 'Old enough, but needs a license.');
 } else {
